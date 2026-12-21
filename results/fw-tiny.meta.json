@@ -1,0 +1,28 @@
+{
+  "label": "whisper-tiny",
+  "identity": {
+    "engine": "faster-whisper",
+    "engine_version": "1.2.1",
+    "runtime": "ctranslate2 4.9.4",
+    "model_id": "Systran/faster-whisper-tiny",
+    "model_sha256_head16": "dcb76c6586fc06cb",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "cpu_threads": 1,
+    "model_revision": "d90ca5fe260221311c53c58e660288d3deb8d356"
+  },
+  "norm_profile": "ar",
+  "manifest": "data/manifest.tsv",
+  "utterances": 120,
+  "audio_seconds": 1299.46,
+  "inference_seconds": 62.35,
+  "load_seconds": 0.41,
+  "realtime_factor": 20.84,
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "machine": "x86_64",
+    "cpu_count": 1
+  },
+  "finished_at": "2026-12-21T20:46:18Z"
+}

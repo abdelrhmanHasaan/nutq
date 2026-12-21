@@ -1,0 +1,5 @@
+run,label,engine,engine_version,runtime,model,model_sha_head16,compute_type,beam_size,n,audio_s,rtf,wer_ar,cer_ar,S,D,I,ref_words,wer_raw,cer_raw
+fw-small,whisper-small,faster-whisper,1.2.1,ctranslate2 4.9.4,Systran/faster-whisper-small,3e305921506d8872,int8,5,120,1299.46,4.22,0.2672,0.0854,514,33,44,2212,0.3091,0.0907
+vosk-small-ar,vosk-small-ar,vosk,0.3.45,kaldi,vosk-model-small-ar-0.3,4196e7d3c3dcc7af,int16,,120,1299.46,10.98,0.4254,0.3564,225,690,26,2212,0.4584,0.3583
+fw-base,whisper-base,faster-whisper,1.2.1,ctranslate2 4.9.4,Systran/faster-whisper-base,d01c3014881c9c6f,int8,5,120,1299.46,11.69,0.4598,0.1623,885,46,86,2212,0.4993,0.1703
+fw-tiny,whisper-tiny,faster-whisper,1.2.1,ctranslate2 4.9.4,Systran/faster-whisper-tiny,dcb76c6586fc06cb,int8,5,120,1299.46,20.84,0.5791,0.2236,1099,51,131,2212,0.6129,0.234

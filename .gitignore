@@ -1,0 +1,5 @@
+data/raw/
+models/
+__pycache__/
+*.pyc
+data/manifest_full_*.tsv

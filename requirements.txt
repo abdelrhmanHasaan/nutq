@@ -1,0 +1,6 @@
+# CPU-only. Nothing here calls a hosted API.
+faster-whisper==1.2.1
+ctranslate2>=4.0
+vosk==0.3.45
+# scripts/make_subset.py and bench/engines.py shell out to ffmpeg/ffprobe.
+# Install ffmpeg from your package manager; it is not a pip package.

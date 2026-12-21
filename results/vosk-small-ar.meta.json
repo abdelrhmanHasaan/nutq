@@ -1,0 +1,27 @@
+{
+  "label": "vosk-small-ar",
+  "identity": {
+    "engine": "vosk",
+    "engine_version": "0.3.45",
+    "runtime": "kaldi",
+    "model_id": "vosk-model-small-ar-0.3",
+    "model_sha256_head16": "4196e7d3c3dcc7af",
+    "compute_type": "int16",
+    "beam_size": null,
+    "cpu_threads": 1
+  },
+  "norm_profile": "ar",
+  "manifest": "data/manifest.tsv",
+  "utterances": 120,
+  "audio_seconds": 1299.46,
+  "inference_seconds": 118.39,
+  "load_seconds": 1.21,
+  "realtime_factor": 10.98,
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "machine": "x86_64",
+    "cpu_count": 1
+  },
+  "finished_at": "2026-12-21T20:52:22Z"
+}
