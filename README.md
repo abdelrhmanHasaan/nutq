@@ -14,9 +14,9 @@
 
 ---
 
-**[Open the page](docs/index.html)** &mdash; all 120 clips, playable, with the four transcripts beside
+**[Open the page](index.html)** &mdash; all 120 clips, playable, with the four transcripts beside
 the reference and each clip's own WER. Static: no server, no model, it reads the committed rows
-and the committed audio. Turn on GitHub Pages with `/docs` and it becomes a URL.
+and the committed audio. GitHub Pages serves it from the repository root.
 
 An open, reproducible word-error-rate benchmark for Arabic speech recognition on
 Egyptian Arabic. It runs open models locally on CPU, scores them the same way,
@@ -319,8 +319,8 @@ data/           manifest.tsv, audio/ (120 clips, CC-BY-4.0), ATTRIBUTION.md
 results/        per-utterance .jsonl + .meta.json per run, summary.csv
 examples/       failures.md, generated from the committed rows
 scripts/        fetch_fleurs.py, make_subset.py, download_models.sh, bootstrap_ci.py,
-                fill_model_hashes.py, build_site_data.py (regenerates docs/data.js)
-docs/           index.html + data.js, the static page
+                fill_model_hashes.py, build_site_data.py (regenerates data.js)
+index.html      the static page, served by GitHub Pages from the repository root
 assets/         icon.svg, icon-512.png, banner.png, the three captures
 ```
 

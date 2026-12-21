@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build docs/data.js for the static page from the committed result rows.
+"""Build data.js for the static page from the committed result rows.
 
     python scripts/build_site_data.py
 
@@ -75,8 +75,8 @@ def main():
         clips.append(entry)
 
     out = {"models": [{"key": k, "label": l, "engine": e} for k, l, e in MODELS], "clips": clips}
-    (ROOT/"docs"/"data.js").write_text("window.NUTQ = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
-    print("checked %d rows, wrote docs/data.js (%d clips)" % (checked, len(clips)))
+    (ROOT/"data.js").write_text("window.NUTQ = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    print("checked %d rows, wrote data.js (%d clips)" % (checked, len(clips)))
 
 
 if __name__ == "__main__":

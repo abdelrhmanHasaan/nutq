@@ -159,7 +159,7 @@ function select(i, noScroll){
   el("detail").innerHTML =
     '<div class="cliphead"><h2>'+c.id+'</h2><span class="meta">'+c.dur.toFixed(2)+' s</span>'
     +'<span class="meta">clip '+(i+1)+' of '+D.clips.length+'</span></div>'
-    +'<audio controls preload="none" src="../data/audio/'+c.id+'.wav"></audio>'
+    +'<audio controls preload="none" src="data/audio/'+c.id+'.wav"></audio>'
     +'<div class="block ref"><div class="lab">Reference<span class="r">normalised, profile ar</span></div>'
     +'<div class="ar">'+esc(c.ref)+'</div></div>'
     + D.models.map(mo=>{
